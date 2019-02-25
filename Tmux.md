@@ -1,4 +1,3 @@
-# Tmux
 > Terminal Multiplexer
 
 ## Keyboard Shortcuts
